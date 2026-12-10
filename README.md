@@ -60,8 +60,8 @@ Phase 2 — Autonomous Governance Oracle: Live API-driven policy validation capa
 
 **Authors & Intellectual Property**
 
-• Angie Ash, JD — Enterprise Procurement, IT/BPO Strategy & Commercial Risk Architecture
-• Vittoria Giannone, MBA — Institutional Systems & Archival Governance
+**Angie Ash, JD** — Enterprise Procurement, IT/BPO Strategy & Commercial Risk Architecture
+**Vittoria Giannone, MBA** — Institutional Systems & Archival Governance
 
 © 2026 Vittoria 808. All rights reserved. Framework architectures, schemas, and governance methodologies are the proprietary intellectual property of the authors.
 

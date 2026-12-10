@@ -41,9 +41,7 @@ Off-Chain Data Privacy: Proprietary negotiation playbooks, M&A vendor schedules,
 
 Cryptographic Auditability: Heavy operational logic stays off-chain while lightweight cryptographic proofs handle identity verification and atomic settlement tracking, ensuring complete audit readiness without storage bloat.
 
-**IV. System Flow & Deployment Model**
-
-## Governance & Risk Architecture
+**IV. Governance Risk Architecture**
 
 | Governance Layer | Structural Logic | Vittoria 808 M2M Implementation | Enterprise & M&A Risk Benefit |
 | :--- | :--- | :--- | :--- |

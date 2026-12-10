@@ -1,7 +1,7 @@
-Vittoria 808 Autonomous M2M Governance Configuration
+#Vittoria 808 Autonomous M2M Governance Configuration
 
 
-Protocol Version: 1.2.0 | Enterprise & Decentralized Procurement Guardrails
+#Protocol Version: 1.2.0 | Enterprise & Decentralized Procurement Guardrails
 
 protocol_metadata:
 name: "Vittoria 808 M2M Governance Protocol"

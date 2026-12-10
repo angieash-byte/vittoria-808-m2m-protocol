@@ -1,28 +1,10 @@
 {
-  "protocol": "Vittoria 808",
-  "version": "1.0.0",
-  "layer": "M2M Procurement Governance",
-  "base_network": "Solana",
-  "architecture": {
-    "storage_mode": "Off-chain, decentralized token-gated vault",
-    "access_verification": "Cryptographic Solana wallet signature",
-    "retrieval_method": "Retrieval-Augmented Generation (RAG) hook"
-  },
+  "schema_version": "1.2.0",
+  "governance_domain": "Autonomous Procurement & Commercial Risk",
+  "vault": { "encryption": "AES-256-GCM", "retrieval": "runtime_rag", "context_flush": true },
   "modules": [
-    {
-      "id": "MOD-001",
-      "name": "M&A Sourcing & Transition Stabilization",
-      "deterministic_outputs": ["Asset Transfer Verification Checklist", "Vendor Continuity SOP"]
-    },
-    {
-      "id": "MOD-002",
-      "name": "Critical Contract Negotiation",
-      "deterministic_outputs": ["Contract Rationalization Parameters", "Automated SLA Protections"]
-    },
-    {
-      "id": "MOD-003",
-      "name": "Web3 & DAO Compliance",
-      "deterministic_outputs": ["Trustless On-Chain Handshake Logic", "Autonomous Dispute Resolution Schema"]
-    }
+    { "code": "GOV-MA-01", "focus": "Post-Merger Vendor Continuity", "rules": { "change_of_control_flag": true, "auto_renew_notice_days": 60 } },
+    { "code": "GOV-IT-02", "focus": "Enterprise SaaS & BPO Controls", "rules": { "min_liability_cap_x": 1.0, "sla_uptime_floor_pct": 99.9 } },
+    { "code": "GOV-SETTLE-03", "focus": "Audit & Settlement Handshake", "rules": { "require_dual_signature": true, "escalate_above_usd": 250000 } }
   ]
 }

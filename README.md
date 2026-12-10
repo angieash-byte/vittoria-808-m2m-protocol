@@ -14,9 +14,9 @@ Vittoria 808 bridges the gap between autonomous execution and institutional risk
 
 Modern enterprises and Private Equity operating teams are aggressively deploying agentic workflows to automate indirect spend, IT/SaaS rationalization, and supplier intelligence. Yet a critical infrastructure gap remains:
 
-**1. Engineering vs. Commercial Governance:** Most agentic frameworks are built by software engineers rather than sourcing, legal, or risk executives. Agents are routinely deployed into high-value commercial environments without enforceable contracting guardrails.
+	**Engineering vs. Commercial Governance:** Most agentic frameworks are built by software engineers rather than sourcing, legal, or risk executives. Agents are routinely deployed into high-value commercial environments without enforceable contracting guardrails.
 
-**2. Human-Only Legacy Tooling:** Traditional procure-to-pay suites, ERP dashboards, and vendor scorecards are designed for human review. They cannot be parsed or executed deterministically during real-time agent-to-agent negotiations.
+	**Human-Only Legacy Tooling:** Traditional procure-to-pay suites, ERP dashboards, and vendor scorecards are designed for human review. They cannot be parsed or executed deterministically during real-time agent-to-agent negotiations.
 Vittoria 808 solves this by translating institutional procurement and legal-commercial playbooks into machine-executable schemas.
 
 **II. Core Architecture: Just-in-Time Deterministic Guardrails**

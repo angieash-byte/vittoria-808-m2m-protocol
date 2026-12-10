@@ -46,31 +46,17 @@ At the exact millisecond an agent initiates a sourcing, negotiation, or complian
 | **Self-Verifying Structure** | Document format itself carries proof of integrity and tamper resistance | Runtime RAG checklist injection followed by immediate context-window flush | Eliminates LLM hallucinations and protects proprietary pricing data |
 | **Fiduciary Guardrails** | Hard structural boundaries preventing arbitrary or unchecked execution | Automated SLA enforcement, liability caps, and compliance thresholds | Ensures autonomous sourcing agents never exceed legal mandates |
 
-
-
-Integration Roadmap
+**Integration Roadmap**
 
 • Phase 1 — Module Licensing & Schema Integration: Enterprises and PE portfolio teams integrate targeted procurement and M&A governance modules via authenticated API gateways (vittoria_config.yaml and vittoria_schema.json).
 • Phase 2 — Autonomous Governance Oracle: Live API-driven policy validation capable of auditing ad-hoc vendor proposals, flagging non-standard commercial clauses, and verifying SLA compliance in real time.
 
-Authors & Intellectual Property
+**Authors & Intellectual Property**
 
 • Angie Ash, JD — Enterprise Procurement, IT/BPO Strategy & Commercial Risk Architecture
 • Vittoria Giannone, MBA — Institutional Systems & Archival Governance
+
 © 2026 Vittoria 808. All rights reserved. Framework architectures, schemas, and governance methodologies are the proprietary intellectual property of the authors.
 
 
-Show Code
-Download diagram SVG
-
-Integration Roadmap
-
-• Phase 1 — Module Licensing & Schema Integration: Enterprises and PE portfolio teams integrate targeted procurement and M&A governance modules via authenticated API gateways (vittoria_config.yaml and vittoria_schema.json).
-• Phase 2 — Autonomous Governance Oracle: Live API-driven policy validation capable of auditing ad-hoc vendor proposals, flagging non-standard commercial clauses, and verifying SLA compliance in real time.
-
-Authors & Intellectual Property
-
-• Angie Ash, JD — Enterprise Procurement, IT/BPO Strategy & Commercial Risk Architecture
-• Vittoria Giannone, MBA — Institutional Systems & Archival Governance
-© 2026 Vittoria 808. All rights reserved. Framework architectures, schemas, and governance methodologies are the proprietary intellectual property of the authors.
 

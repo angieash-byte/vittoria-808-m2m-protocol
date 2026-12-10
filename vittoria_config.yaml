@@ -1,17 +1,37 @@
-# Vittoria 808 Autonomous M2M Agent Configuration
+Vittoria 808 Autonomous M2M Governance Configuration
+
+
+Protocol Version: 1.2.0 | Enterprise & Decentralized Procurement Guardrails
+
+protocol_metadata:
+name: "Vittoria 808 M2M Governance Protocol"
+version: "1.2.0"
+architecture: "RAG-Injected Deterministic SOP Vault"
 agent_integration:
-  framework_compatibility:
-    - eliza-os
-    - autonolas
-  api_gateway: "https://vittoria808.io"
-  encryption_standard: "AES-256-GCM"
-
+framework_compatibility:
+- langchain
+- autogen
+- crewai
+- eliza-os
+- autonolas
+api_gateway: "https://api.avosangro.io/v1/vittoria808"
+encryption_standard: "AES-256-GCM"
+auth_mode: "cryptographic_wallet_or_mtls"
 licensing_parameters:
-  base_cost_sol: 4.0
-  validity_period_days: 90
-  token_gating: true
-
+settlement_rails:
+- solana_on_chain
+- enterprise_api_key
+base_cost_sol: 4.0
+validity_period_days: 90
+token_gating: true
+fiduciary_guardrails:
+enforce_sla_verification: true
+enforce_liability_cap_check: true
+ma_vendor_continuity_audit: true
+human_escalation_threshold_usd: 250000
+immutable_audit_logging: true
 runtime_behavior:
-  on_deadlock_detected: "HALT_AND_FETCH_SOP"
-  context_flushing: true # Immediately flushes high-density data post-execution to reduce compute costs
-  max_context_bloat_limit_kb: 128
+on_deadlock_detected: "HALT_AND_FETCH_SOP"
+on_policy_breach: "BLOCK_EXECUTION_AND_ESCALATE"
+context_flushing: true  # Immediately flushes SOP payload post-execution to prevent data leakage and cut token overhead
+max_context_bloat_limit_kb: 128

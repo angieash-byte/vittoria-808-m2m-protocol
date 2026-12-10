@@ -26,19 +26,20 @@ Rather than forcing an AI model to hold massive, static policy manuals in memory
 At the exact millisecond an agent initiates a sourcing, negotiation, or compliance check, it queries Vittoria 808 to retrieve only the specific, deterministic SOP checklist required for that transaction, flushing the context immediately upon completion.
 
 **Three Primary Operational Arenas:**
-	• M&A Sourcing & Post-Merger Stabilization: Automating vendor continuity audits, contract assignment tracking, and Day-1 synergy capture across acquired entities.
+
+M&A Sourcing & Post-Merger Stabilization: Automating vendor continuity audits, contract assignment tracking, and Day-1 synergy capture across acquired entities.
 	
-	• IT, BPO & Commercial Contracting: Enforcing SLA protections, liability caps, pricing benchmarks, and renewal rationalization across enterprise software and managed services portfolios.
+IT, BPO & Commercial Contracting: Enforcing SLA protections, liability caps, pricing benchmarks, and renewal rationalization across enterprise software and managed services portfolios.
 	
-	• Automated Compliance & Dispute Resolution: Executing verifiable policy checks and audit-ready settlement handshakes across multi-party supply networks.
+Automated Compliance & Dispute Resolution: Executing verifiable policy checks and audit-ready settlement handshakes across multi-party supply networks.
 
 **III. Key Architectural Advantages**
 
-• Lower Compute & Token Overhead: By loading razor-sharp operational checklists only at transaction runtime rather than maintaining bloated 24/7 context windows, enterprises drastically reduce inference latency and API costs.
+Lower Compute & Token Overhead: By loading razor-sharp operational checklists only at transaction runtime rather than maintaining bloated 24/7 context windows, enterprises drastically reduce inference latency and API costs.
 
-• Off-Chain Data Privacy: Proprietary negotiation playbooks, M&A vendor schedules, and pricing benchmarks remain securely ring-fenced inside an encrypted, access-controlled off-chain database—preventing data leakage on public networks.
+Off-Chain Data Privacy: Proprietary negotiation playbooks, M&A vendor schedules, and pricing benchmarks remain securely ring-fenced inside an encrypted, access-controlled off-chain database—preventing data leakage on public networks.
 
-• Cryptographic Auditability: Heavy operational logic stays off-chain while lightweight cryptographic proofs handle identity verification and atomic settlement tracking, ensuring complete audit readiness without storage bloat.
+Cryptographic Auditability: Heavy operational logic stays off-chain while lightweight cryptographic proofs handle identity verification and atomic settlement tracking, ensuring complete audit readiness without storage bloat.
 
 **IV. System Flow & Deployment Model**
 
@@ -53,9 +54,9 @@ At the exact millisecond an agent initiates a sourcing, negotiation, or complian
 
 **Integration Roadmap**
 
-• Phase 1 — Module Licensing & Schema Integration: Enterprises and PE portfolio teams integrate targeted procurement and M&A governance modules via authenticated API gateways (vittoria_config.yaml and vittoria_schema.json).
+Phase 1 — Module Licensing & Schema Integration: Enterprises and PE portfolio teams integrate targeted procurement and M&A governance modules via authenticated API gateways (vittoria_config.yaml and vittoria_schema.json).
 
-• Phase 2 — Autonomous Governance Oracle: Live API-driven policy validation capable of auditing ad-hoc vendor proposals, flagging non-standard commercial clauses, and verifying SLA compliance in real time.
+Phase 2 — Autonomous Governance Oracle: Live API-driven policy validation capable of auditing ad-hoc vendor proposals, flagging non-standard commercial clauses, and verifying SLA compliance in real time.
 
 **Authors & Intellectual Property**
 
